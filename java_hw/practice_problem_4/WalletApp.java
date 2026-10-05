@@ -37,12 +37,15 @@ class Wallet{
 
     // task 02 & 04
     public void withdraw(double amount){
+        // task 02
         // if(amount <= this.balance){
         //     this.balance -= amount;
         // }
         // else{
         //     System.out.println("Insufficient balance");
         // }
+    
+        // task 04
         withdraw(amount, "N/A");
     }
 
